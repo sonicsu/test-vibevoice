@@ -103,6 +103,9 @@ https://github.com/user-attachments/assets/a357c4b6-9768-495c-a576-1618f6275727
 
 For more examples, see the [Project Page](https://microsoft.github.io/VibeVoice).
 
+## Roadmap
+
+We are actively working on improving VibeVoice. Please check [TODO.md](TODO.md) for our detailed roadmap, including planned features, engineering improvements, and documentation updates.
 
 
 ## Risks and limitations
